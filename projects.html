@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <a href="index.html" class="logo">My Portfolio</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="cv.html">CV</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Projects</h1>
+        <p class="intro">Two of my works from GEN1203 Business Computer and AI Applications. Tap a picture to see it in full size.</p>
+
+        <div class="project">
+            <a href="images/project1.png" target="_blank"><img src="images/project1.png" alt="Revenue by branch and month table and chart"></a>
+            <div class="project-text">
+                <h2>Project 1: Cleaning and analysing Q1 sales (Assignment 1)</h2>
+                <p><b>Question:</b> Which branches and product categories brought Tulpar Electronics the most revenue in Q1 2026?</p>
+                <p><b>What I did:</b> I cleaned a messy sales export: dates stored as text, different spellings of branch names, extra spaces and a typed total. Then I built summary tables with SUMIFS and a stacked bar chart.</p>
+                <p><b>What I found:</b> Q1 revenue was about 59.2 million KZT. Shymkent was the top branch with 34.5%, February was the peak month, and laptops brought 46.5% of revenue.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <a href="images/project2.png" target="_blank"><img src="images/project2.png" alt="VLOOKUP working table and revenue answers"></a>
+            <div class="project-text">
+                <h2>Project 2: Checking Q3 sales with VLOOKUP (Assignment 2)</h2>
+                <p><b>Question:</b> How much did Tulpar earn from business customers in Q3, and were the AI's answers correct?</p>
+                <p><b>What I did:</b> I used VLOOKUP with IFERROR to bring prices, categories and cities from the Products and Customers sheets into one working table. I also marked duplicate orders and returns, and compared my results with the AI's answers.</p>
+                <p><b>What I found:</b> Q3 revenue was 92,847,000 KZT after removing duplicates and returns. Almaty brought 48.4% of it, and my results matched the AI's answers.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026. Marketing student at KIMEP University.</p>
+    </footer>
+</body>
+</html>
